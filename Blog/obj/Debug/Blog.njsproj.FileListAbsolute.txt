@@ -1,0 +1,3 @@
+C:\Users\timkl\Documents\дз\тестирование\Blog\Blog\obj\Debug\Blog.njsproj.AssemblyReference.cache
+C:\Users\timkl\Documents\дз\тестирование\Blog\Blog\obj\Debug\Blog.njsproj.CoreCompileInputs.cache
+C:\Users\timkl\Documents\дз\тестирование\Blog\Blog\bin\Microsoft.NodejsTools.WebRole.dll
